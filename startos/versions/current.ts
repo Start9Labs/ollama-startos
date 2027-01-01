@@ -1,18 +1,18 @@
 import { VersionInfo, IMPOSSIBLE } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.40.24:0',
+  version: '0.40.26:0',
   releaseNotes: {
     en_US:
-      'Updated Ollama to 0.40.24. Adds support for new models including MolmoWeb2, Nemotron 3.5 Decision and Clef 2, makes tool calling more reliable through the OpenAI-compatible API, and reports an error when a reply is cut off instead of showing it as complete. Full notes: https://github.com/ollama/ollama/releases/tag/v0.40.24',
+      'Updated Ollama to 0.40.26. Makes tool calling more reliable with Muse Glimmer 1.0 and 1.5, streams long responses faster through the OpenAI-compatible Responses API, and fixes an error in OpenAI-compatible chats when an earlier tool call had empty arguments. Full notes: https://github.com/ollama/ollama/releases/tag/v0.40.26',
     es_ES:
-      'Ollama actualizado a 0.40.24. Añade compatibilidad con nuevos modelos como MolmoWeb2, Nemotron 3.5 Decision y Clef 2, hace más fiables las llamadas a herramientas mediante la API compatible con OpenAI e informa de un error cuando una respuesta se corta, en lugar de mostrarla como completa. Notas completas: https://github.com/ollama/ollama/releases/tag/v0.40.24',
+      'Ollama actualizado a 0.40.26. Hace más fiables las llamadas a herramientas con Muse Glimmer 1.0 y 1.5, transmite más rápido las respuestas largas mediante la API Responses compatible con OpenAI y corrige un error en los chats compatibles con OpenAI cuando una llamada a herramienta anterior tenía argumentos vacíos. Notas completas: https://github.com/ollama/ollama/releases/tag/v0.40.26',
     de_DE:
-      'Ollama auf 0.40.24 aktualisiert. Unterstützt neue Modelle wie MolmoWeb2, Nemotron 3.5 Decision und Clef 2, macht Tool-Aufrufe über die OpenAI-kompatible API zuverlässiger und meldet einen Fehler, wenn eine Antwort abgeschnitten wird, statt sie als vollständig anzuzeigen. Vollständige Hinweise: https://github.com/ollama/ollama/releases/tag/v0.40.24',
+      'Ollama auf 0.40.26 aktualisiert. Macht Tool-Aufrufe mit Muse Glimmer 1.0 und 1.5 zuverlässiger, streamt lange Antworten über die OpenAI-kompatible Responses-API schneller und behebt einen Fehler in OpenAI-kompatiblen Chats, wenn ein früherer Tool-Aufruf leere Argumente hatte. Vollständige Hinweise: https://github.com/ollama/ollama/releases/tag/v0.40.26',
     pl_PL:
-      'Zaktualizowano Ollama do wersji 0.40.24. Dodaje obsługę nowych modeli, w tym MolmoWeb2, Nemotron 3.5 Decision i Clef 2, zwiększa niezawodność wywołań narzędzi przez API zgodne z OpenAI oraz zgłasza błąd, gdy odpowiedź zostanie ucięta, zamiast pokazywać ją jako kompletną. Pełne informacje: https://github.com/ollama/ollama/releases/tag/v0.40.24',
+      'Zaktualizowano Ollama do wersji 0.40.26. Zwiększa niezawodność wywołań narzędzi w modelach Muse Glimmer 1.0 i 1.5, przyspiesza strumieniowanie długich odpowiedzi przez API Responses zgodne z OpenAI oraz naprawia błąd w czatach zgodnych z OpenAI, gdy wcześniejsze wywołanie narzędzia miało puste argumenty. Pełne informacje: https://github.com/ollama/ollama/releases/tag/v0.40.26',
     fr_FR:
-      'Mise à jour d’Ollama vers 0.40.24. Prend en charge de nouveaux modèles, dont MolmoWeb2, Nemotron 3.5 Decision et Clef 2, fiabilise les appels d’outils via l’API compatible OpenAI et signale une erreur lorsqu’une réponse est tronquée au lieu de l’afficher comme complète. Notes complètes : https://github.com/ollama/ollama/releases/tag/v0.40.24',
+      'Mise à jour d’Ollama vers 0.40.26. Fiabilise les appels d’outils avec Muse Glimmer 1.0 et 1.5, accélère la diffusion des longues réponses via l’API Responses compatible OpenAI et corrige une erreur dans les conversations compatibles OpenAI lorsqu’un appel d’outil précédent avait des arguments vides. Notes complètes : https://github.com/ollama/ollama/releases/tag/v0.40.26',
   },
   migrations: {
     up: async ({ effects }) => {},
